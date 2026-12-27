@@ -1,0 +1,65 @@
+[
+  [
+    0,
+    "start_tree",
+    [
+      "Rae",
+      "Kit"
+    ]
+  ],
+  [
+    0,
+    "attach",
+    [
+      1,
+      0,
+      "Rae",
+      "Ana",
+      "Ana is Rae's stepmother."
+    ]
+  ],
+  [
+    0,
+    "attach",
+    [
+      1,
+      1,
+      "Rae",
+      "Ana",
+      "Ana gave birth to Rae."
+    ]
+  ],
+  [
+    0,
+    "attach",
+    [
+      1,
+      2,
+      "Kit",
+      "Tim",
+      "Kit is the son of Tim."
+    ]
+  ],
+  [
+    0,
+    "attach",
+    [
+      1,
+      3,
+      "Ana",
+      "Bo",
+      "Ana is Bo's daughter."
+    ]
+  ],
+  [
+    0,
+    "attach",
+    [
+      1,
+      4,
+      "Tim",
+      "Bo",
+      "Bo fathered Tim."
+    ]
+  ]
+]
