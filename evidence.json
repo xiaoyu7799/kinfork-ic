@@ -1,22 +1,22 @@
 {
   "network": "Stable Studionet",
   "chain": 61999,
-  "sourceSha256": "97bfbf6882e288c55ea45b20ca487605b4244ea8bbe00ef59157800dbd6065e8",
+  "sourceSha256": "de1564d9676b5c0e63bc5341fb6693f86b2a98c0755327c3babd6ff339eec662",
   "transactions": [
     {
       "method": "deploy",
       "args": [],
-      "actor": "0xb744380e70C4Ca84aeB7716ca65a2783B1DA7A1c",
-      "hash": "0x6cd5b1fecb9e939258b1b2031a3c91e020764ab085efebcad10d72d970a303bd",
+      "actor": "0x7f000d93f1BF1ae7C1e75c15Bbd8b5E25Bdf9c18",
+      "hash": "0x96585e730bdc25ba05fde06abfc498ff4767aa43eb1b2d41a16ee86c25248c1e",
       "status": "FINALIZED",
       "execution": "FINISHED_WITH_RETURN",
       "result": 1,
       "votes": {
-        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
-        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
-        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
-        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
-        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle"
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
       }
     },
     {
@@ -25,127 +25,128 @@
         "Rae",
         "Kit"
       ],
-      "actor": "0xb744380e70C4Ca84aeB7716ca65a2783B1DA7A1c",
-      "hash": "0x659e4476b8c008a9aa5095e6b00a480de08523042799d3596f12c43044393e41",
+      "actor": "0x7f000d93f1BF1ae7C1e75c15Bbd8b5E25Bdf9c18",
+      "hash": "0x1739744c635b173c7ebfe0fd973b67cc6267f117377975a89fc068638ed3f2db",
       "status": "FINALIZED",
       "execution": "FINISHED_WITH_RETURN",
       "result": 1,
       "votes": {
-        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
-        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
-        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
         "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
-        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
       }
     },
     {
-      "method": "attach",
+      "method": "submit",
       "args": [
         1,
         0,
         "Rae",
-        "Ana",
-        "Ana is Rae's stepmother."
+        "Bo",
+        "folio 1",
+        "Bo is the biological father of Rae."
       ],
-      "actor": "0xb744380e70C4Ca84aeB7716ca65a2783B1DA7A1c",
-      "hash": "0x4f2ee710dd28008025c6e7e8c51f7204e2c23cd4aca6e39786d22e4adad622e2",
+      "actor": "0x7f000d93f1BF1ae7C1e75c15Bbd8b5E25Bdf9c18",
+      "hash": "0x219c3255d1c32b783bcc3ba1d64012f8b3c8844e289d5ada3d10cdb9dc60dd3e",
       "status": "FINALIZED",
       "execution": "FINISHED_WITH_RETURN",
       "result": 1,
       "votes": {
-        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
         "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
-        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
-        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
-        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
       }
     },
     {
-      "method": "attach",
+      "method": "start_tree",
       "args": [
-        1,
-        1,
-        "Rae",
-        "Ana",
-        "Ana gave birth to Rae."
+        "Kit",
+        "Bo"
       ],
-      "actor": "0xb744380e70C4Ca84aeB7716ca65a2783B1DA7A1c",
-      "hash": "0x9638c1f4aa990233a8be5347f9a2c181bd5dfdc32d8e1f6ba3907befa1089224",
+      "actor": "0xdbBeCAa5d4727f4eef8D3F8A5CEebF93d9ea1917",
+      "hash": "0xe7de92c0af6e05bf4dedfa74e0396d38134a8e11db15a729208c5b3f01456e0c",
       "status": "FINALIZED",
       "execution": "FINISHED_WITH_RETURN",
       "result": 1,
       "votes": {
-        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
-        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle"
+      }
+    },
+    {
+      "method": "submit",
+      "args": [
+        2,
+        0,
+        "Kit",
+        "Bo",
+        "folio 4",
+        "Kit is the biological son of Bo."
+      ],
+      "actor": "0xdbBeCAa5d4727f4eef8D3F8A5CEebF93d9ea1917",
+      "hash": "0x4d52481d608dcd90a3de5f84025244832ed8de37545257ddb2fb6f4cba9821dc",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "result": 1,
+      "votes": {
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
         "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
-        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "disagree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "disagree"
+      }
+    },
+    {
+      "method": "submit",
+      "args": [
+        2,
+        1,
+        "Kit",
+        "Bo",
+        "folio 5",
+        "Bo is not Kit's biological father."
+      ],
+      "actor": "0x33708745cb3d385C869823B369C126b5091c0abd",
+      "hash": "0xc3373fb9d96fee8ef5cb753b495b4d4e1329629b9ece32de53cf7b5e91496fa4",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "result": 1,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
         "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
       }
     },
     {
-      "method": "attach",
+      "method": "submit",
       "args": [
-        1,
+        2,
         2,
         "Kit",
-        "Tim",
-        "Kit is the son of Tim."
+        "Bo",
+        "folio 6",
+        "Correction to folio 5: the denial confused Kit with another child. Bo is Kit's biological father. The denial is withdrawn."
       ],
-      "actor": "0xb744380e70C4Ca84aeB7716ca65a2783B1DA7A1c",
-      "hash": "0xa3a384d24c7a862cd34dbebaa30a0f32d5c61a0145786b694311b5b8f9e44581",
+      "actor": "0x0875984fB9e9B1704D340a7c5a37EA1Abee67CE0",
+      "hash": "0x49d8a7b409892dd0583d85f46979249178b0fae0c11d5b0eb18126703e23fe57",
       "status": "FINALIZED",
       "execution": "FINISHED_WITH_RETURN",
       "result": 1,
       "votes": {
-        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
-        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
-        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
         "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
-        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree"
-      }
-    },
-    {
-      "method": "attach",
-      "args": [
-        1,
-        3,
-        "Ana",
-        "Bo",
-        "Ana is Bo's daughter."
-      ],
-      "actor": "0xb744380e70C4Ca84aeB7716ca65a2783B1DA7A1c",
-      "hash": "0x3673edbd9686e4b069e4e40355442dd5d392e44f6d0e7b298e5d84c79ddd5637",
-      "status": "FINALIZED",
-      "execution": "FINISHED_WITH_RETURN",
-      "result": 1,
-      "votes": {
-        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "disagree",
-        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
-        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
         "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
-        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
-      }
-    },
-    {
-      "method": "attach",
-      "args": [
-        1,
-        4,
-        "Tim",
-        "Bo",
-        "Bo fathered Tim."
-      ],
-      "actor": "0xb744380e70C4Ca84aeB7716ca65a2783B1DA7A1c",
-      "hash": "0x7799a5a4ca0d95bea87f67cc8f7f80cb53b4af23d74cbd289bc789233d1ea136",
-      "status": "FINALIZED",
-      "execution": "FINISHED_WITH_RETURN",
-      "result": 1,
-      "votes": {
-        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
-        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
-        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
-        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
-        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "disagree"
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
       }
     }
   ],
@@ -158,9 +159,13 @@
           "kit"
         ],
         "edges": {},
-        "history": [],
+        "cases": {},
+        "version": 0,
+        "result": {
+          "kind": "UNLINKED"
+        },
         "state": "UNLINKED",
-        "author": "0xb744380e70c4ca84aeb7716ca65a2783b1da7a1c"
+        "author": "0x7f000d93f1bf1ae7c1e75c15bbd8b5e25bdf9c18"
       }
     },
     {
@@ -171,233 +176,163 @@
           "kit"
         ],
         "edges": {},
-        "history": [
-          {
-            "child": "rae",
-            "parent": "ana",
-            "excerpt": "Ana is Rae's stepmother.",
-            "relation": "OTHER",
-            "certainty": "ASSERTED"
-          }
-        ],
-        "state": "UNLINKED",
-        "author": "0xb744380e70c4ca84aeb7716ca65a2783b1da7a1c",
-        "result": {
-          "kind": "UNLINKED"
-        }
-      }
-    },
-    {
-      "id": 1,
-      "state": {
-        "pair": [
-          "rae",
-          "kit"
-        ],
-        "edges": {
-          "rae": "ana"
-        },
-        "history": [
-          {
-            "child": "rae",
-            "parent": "ana",
-            "excerpt": "Ana is Rae's stepmother.",
-            "relation": "OTHER",
-            "certainty": "ASSERTED"
-          },
-          {
-            "child": "rae",
-            "parent": "ana",
-            "excerpt": "Ana gave birth to Rae.",
-            "relation": "PARENT",
-            "certainty": "ASSERTED"
-          }
-        ],
-        "state": "UNLINKED",
-        "author": "0xb744380e70c4ca84aeb7716ca65a2783b1da7a1c",
-        "result": {
-          "kind": "UNLINKED"
-        }
-      }
-    },
-    {
-      "id": 1,
-      "state": {
-        "pair": [
-          "rae",
-          "kit"
-        ],
-        "edges": {
-          "rae": "ana",
-          "kit": "tim"
-        },
-        "history": [
-          {
-            "child": "rae",
-            "parent": "ana",
-            "excerpt": "Ana is Rae's stepmother.",
-            "relation": "OTHER",
-            "certainty": "ASSERTED"
-          },
-          {
-            "child": "rae",
-            "parent": "ana",
-            "excerpt": "Ana gave birth to Rae.",
-            "relation": "PARENT",
-            "certainty": "ASSERTED"
-          },
-          {
-            "child": "kit",
-            "parent": "tim",
-            "excerpt": "Kit is the son of Tim.",
-            "relation": "PARENT",
-            "certainty": "ASSERTED"
-          }
-        ],
-        "state": "UNLINKED",
-        "author": "0xb744380e70c4ca84aeb7716ca65a2783b1da7a1c",
-        "result": {
-          "kind": "UNLINKED"
-        }
-      }
-    },
-    {
-      "id": 1,
-      "state": {
-        "pair": [
-          "rae",
-          "kit"
-        ],
-        "edges": {
-          "rae": "ana",
-          "kit": "tim",
-          "ana": "bo"
-        },
-        "history": [
-          {
-            "child": "rae",
-            "parent": "ana",
-            "excerpt": "Ana is Rae's stepmother.",
-            "relation": "OTHER",
-            "certainty": "ASSERTED"
-          },
-          {
-            "child": "rae",
-            "parent": "ana",
-            "excerpt": "Ana gave birth to Rae.",
-            "relation": "PARENT",
-            "certainty": "ASSERTED"
-          },
-          {
-            "child": "kit",
-            "parent": "tim",
-            "excerpt": "Kit is the son of Tim.",
-            "relation": "PARENT",
-            "certainty": "ASSERTED"
-          },
-          {
-            "child": "ana",
+        "cases": {
+          "rae": {
             "parent": "bo",
-            "excerpt": "Ana is Bo's daughter.",
-            "relation": "PARENT",
-            "certainty": "ASSERTED"
+            "sources": [
+              {
+                "by": "0x7f000d93f1bf1ae7c1e75c15bbd8b5e25bdf9c18",
+                "source": "folio 1",
+                "excerpt": "Bo is the biological father of Rae.",
+                "ruling": "SUPPORT"
+              }
+            ],
+            "status": "PENDING"
           }
-        ],
-        "state": "UNLINKED",
-        "author": "0xb744380e70c4ca84aeb7716ca65a2783b1da7a1c",
+        },
+        "version": 1,
         "result": {
           "kind": "UNLINKED"
-        }
+        },
+        "state": "UNLINKED",
+        "author": "0x7f000d93f1bf1ae7c1e75c15bbd8b5e25bdf9c18"
       }
     },
     {
-      "id": 1,
+      "id": 2,
       "state": {
         "pair": [
-          "rae",
-          "kit"
+          "kit",
+          "bo"
+        ],
+        "edges": {},
+        "cases": {},
+        "version": 0,
+        "result": {
+          "kind": "UNLINKED"
+        },
+        "state": "UNLINKED",
+        "author": "0xdbbecaa5d4727f4eef8d3f8a5ceebf93d9ea1917"
+      }
+    },
+    {
+      "id": 2,
+      "state": {
+        "pair": [
+          "kit",
+          "bo"
+        ],
+        "edges": {},
+        "cases": {
+          "kit": {
+            "parent": "bo",
+            "sources": [
+              {
+                "by": "0xdbbecaa5d4727f4eef8d3f8a5ceebf93d9ea1917",
+                "source": "folio 4",
+                "excerpt": "Kit is the biological son of Bo.",
+                "ruling": "SUPPORT"
+              }
+            ],
+            "status": "PENDING"
+          }
+        },
+        "version": 1,
+        "result": {
+          "kind": "UNLINKED"
+        },
+        "state": "UNLINKED",
+        "author": "0xdbbecaa5d4727f4eef8d3f8a5ceebf93d9ea1917"
+      }
+    },
+    {
+      "id": 2,
+      "state": {
+        "pair": [
+          "kit",
+          "bo"
+        ],
+        "edges": {},
+        "cases": {
+          "kit": {
+            "parent": "bo",
+            "sources": [
+              {
+                "by": "0xdbbecaa5d4727f4eef8d3f8a5ceebf93d9ea1917",
+                "source": "folio 4",
+                "excerpt": "Kit is the biological son of Bo.",
+                "ruling": "SUPPORT"
+              },
+              {
+                "by": "0x33708745cb3d385c869823b369c126b5091c0abd",
+                "source": "folio 5",
+                "excerpt": "Bo is not Kit's biological father.",
+                "ruling": "COUNTER"
+              }
+            ],
+            "status": "DISPUTED"
+          }
+        },
+        "version": 2,
+        "result": {
+          "kind": "UNLINKED"
+        },
+        "state": "FROZEN",
+        "author": "0xdbbecaa5d4727f4eef8d3f8a5ceebf93d9ea1917"
+      }
+    },
+    {
+      "id": 2,
+      "state": {
+        "pair": [
+          "kit",
+          "bo"
         ],
         "edges": {
-          "rae": "ana",
-          "kit": "tim",
-          "ana": "bo",
-          "tim": "bo"
+          "kit": "bo"
         },
-        "history": [
-          {
-            "child": "rae",
-            "parent": "ana",
-            "excerpt": "Ana is Rae's stepmother.",
-            "relation": "OTHER",
-            "certainty": "ASSERTED"
-          },
-          {
-            "child": "rae",
-            "parent": "ana",
-            "excerpt": "Ana gave birth to Rae.",
-            "relation": "PARENT",
-            "certainty": "ASSERTED"
-          },
-          {
-            "child": "kit",
-            "parent": "tim",
-            "excerpt": "Kit is the son of Tim.",
-            "relation": "PARENT",
-            "certainty": "ASSERTED"
-          },
-          {
-            "child": "ana",
+        "cases": {
+          "kit": {
             "parent": "bo",
-            "excerpt": "Ana is Bo's daughter.",
-            "relation": "PARENT",
-            "certainty": "ASSERTED"
-          },
-          {
-            "child": "tim",
-            "parent": "bo",
-            "excerpt": "Bo fathered Tim.",
-            "relation": "PARENT",
-            "certainty": "ASSERTED"
+            "sources": [
+              {
+                "by": "0xdbbecaa5d4727f4eef8d3f8a5ceebf93d9ea1917",
+                "source": "folio 4",
+                "excerpt": "Kit is the biological son of Bo.",
+                "ruling": "SUPPORT"
+              },
+              {
+                "by": "0x33708745cb3d385c869823b369c126b5091c0abd",
+                "source": "folio 5",
+                "excerpt": "Bo is not Kit's biological father.",
+                "ruling": "COUNTER"
+              },
+              {
+                "by": "0x0875984fb9e9b1704d340a7c5a37ea1abee67ce0",
+                "source": "folio 6",
+                "excerpt": "Correction to folio 5: the denial confused Kit with another child. Bo is Kit's biological father. The denial is withdrawn.",
+                "ruling": "RESTORED"
+              }
+            ],
+            "status": "RESTORED"
           }
-        ],
-        "state": "COUSINS",
-        "author": "0xb744380e70c4ca84aeb7716ca65a2783b1da7a1c",
+        },
+        "version": 3,
         "result": {
           "common": "bo",
           "steps": [
-            2,
-            2
+            1,
+            0
           ],
-          "removed": 0,
-          "degree": 1,
-          "kind": "COUSINS"
-        }
+          "removed": 1,
+          "degree": null,
+          "kind": "LINEAL"
+        },
+        "state": "LINEAL",
+        "author": "0xdbbecaa5d4727f4eef8d3f8a5ceebf93d9ea1917"
       }
     }
   ],
-  "address": "0xB158bD1896DA6121c523c8E16908d90B89E01215",
-  "failures": [
-    {
-      "method": "attach",
-      "args": [
-        1,
-        4,
-        "Tim",
-        "Bo",
-        "Bo fathered Tim."
-      ],
-      "actor": "0xb744380e70C4Ca84aeB7716ca65a2783B1DA7A1c",
-      "hash": "0x451b78545c175418441fa1fbd7c0142524551be1ec18d04aeb14ae0ab3d7cf99",
-      "status": "FINALIZED",
-      "execution": "FINISHED_WITH_RETURN",
-      "result": 2,
-      "votes": {
-        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
-        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "disagree",
-        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
-        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "disagree",
-        "0xe358f855C96d8E7243836cf986eb037175B9467e": "disagree"
-      }
-    }
-  ]
+  "address": "0x70BBC29AfaC3602770C9A213d64b3939de1EAa43",
+  "failures": []
 }

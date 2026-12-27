@@ -9,57 +9,58 @@
   ],
   [
     0,
-    "attach",
+    "submit",
     [
       1,
       0,
       "Rae",
-      "Ana",
-      "Ana is Rae's stepmother."
+      "Bo",
+      "folio 1",
+      "Bo is the biological father of Rae."
     ]
   ],
   [
-    0,
-    "attach",
+    5,
+    "start_tree",
     [
-      1,
-      1,
-      "Rae",
-      "Ana",
-      "Ana gave birth to Rae."
+      "Kit",
+      "Bo"
     ]
   ],
   [
-    0,
-    "attach",
+    5,
+    "submit",
     [
+      2,
+      0,
+      "Kit",
+      "Bo",
+      "folio 4",
+      "Kit is the biological son of Bo."
+    ]
+  ],
+  [
+    3,
+    "submit",
+    [
+      2,
       1,
+      "Kit",
+      "Bo",
+      "folio 5",
+      "Bo is not Kit's biological father."
+    ]
+  ],
+  [
+    4,
+    "submit",
+    [
+      2,
       2,
       "Kit",
-      "Tim",
-      "Kit is the son of Tim."
-    ]
-  ],
-  [
-    0,
-    "attach",
-    [
-      1,
-      3,
-      "Ana",
       "Bo",
-      "Ana is Bo's daughter."
-    ]
-  ],
-  [
-    0,
-    "attach",
-    [
-      1,
-      4,
-      "Tim",
-      "Bo",
-      "Bo fathered Tim."
+      "folio 6",
+      "Correction to folio 5: the denial confused Kit with another child. Bo is Kit's biological father. The denial is withdrawn."
     ]
   ]
 ]

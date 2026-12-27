@@ -53,25 +53,71 @@ class Behavior(unittest.TestCase):
         for value in [{}, {"x": True}, {"x": "yes", "extra": 1}]:
             self.output(**value)
             with self.assertRaises(ValueError):
-                c.ballot("", {}, {"x": ["yes"]})
+                c.ballot("", {}, {"x": ["YES"]})
 
     def test_validator_divergence(self):
         values = iter([{"x": "yes"}, {"x": "no"}])
         host.gl.nondet.exec_prompt = lambda *args, **kwargs: next(values)
         with self.assertRaises(AssertionError):
-            c.ballot("", {}, {"x": ["yes", "no"]})
+            c.ballot("", {}, {"x": ["YES", "NO"]})
 
-
-    def test_direction(self):
+    def prepare(self):
         self.app.start_tree("A", "B")
-        self.output(relation="REVERSE", certainty="ASSERTED")
-        self.app.attach(1, 0, "A", "B", "A fathered B")
-        self.assertFalse(self.record()["edges"])
         self.output(relation="PARENT", certainty="ASSERTED")
-        self.app.attach(1, 1, "A", "B", "B fathered A")
-        self.assertEqual(self.record()["state"], "LINEAL")
+        for version, who in enumerate(["a", "b"]):
+            self.sign(who)
+            self.app.submit(1, version, "A", "B", str(version), "Source " + str(version))
+        self.assertEqual(json.loads(self.app.certificate(1))["result"]["kind"], "LINEAL")
+        self.sign("c")
+        self.output(relation="DENIAL", certainty="ASSERTED")
+        self.app.submit(1, 2, "A", "B", "3", "No")
+        self.assertEqual(self.record()["state"], "FROZEN")
+        self.assertEqual(self.record()["edges"], {})
         with self.assertRaises(ValueError):
-            self.app.attach(1, 2, "B", "A", "A fathered B")
+            self.app.certificate(1)
+
+    def test_revocation(self):
+        self.prepare()
+        self.sign("d")
+        self.output(correction="REPEAT", conclusion="NO")
+        with self.assertRaises(ValueError):
+            self.app.submit(1, 3, "A", "B", "4", "Again")
+        self.output(correction="EXPLICIT", conclusion="NO")
+        self.app.submit(1, 3, "A", "B", "4", "Correction")
+        self.assertEqual(self.record()["cases"]["a"]["status"], "REVOKED")
+        self.assertEqual(self.record()["state"], "UNLINKED")
+        with self.assertRaises(ValueError):
+            self.app.certificate(1)
+
+    def test_restore(self):
+        self.prepare()
+        self.output(correction="EXPLICIT", conclusion="YES")
+        for who in ["a","b","c"]:
+            self.sign(who)
+            with self.assertRaises(ValueError):
+                self.app.submit(1, 3, "A", "B", "4", "Correction")
+        self.sign("d")
+        self.app.submit(1, 3, "A", "B", "4", "Correction")
+        self.assertEqual(json.loads(self.app.certificate(1))["version"], 4)
+        self.assertEqual(self.record()["edges"], {"a":"b"})
+
+    def test_reserved_cycle_and_duplicate_checks(self):
+        self.app.start_tree("A","B")
+        self.output(relation="PARENT", certainty="ASSERTED")
+        self.app.submit(1,0,"A","B","book","Quote")
+        with self.assertRaises(ValueError):
+            self.app.submit(1,1,"B","A","two","cycle")
+        for who, version, source, text in [("a",1,"two","q"),("b",1,"Book","q"),
+                                           ("b",1,"two"," quote "),("b",0,"two","q")]:
+            self.sign(who)
+            with self.assertRaises(ValueError):
+                self.app.submit(1,version,"A","B",source,text)
+        self.assertEqual(self.record()["edges"], {})
+
+    def test_semantic_boundaries(self):
+        self.assertEqual(c.stance(["PARENT","SPECULATIVE"]), c.stance(["OTHER","ASSERTED"]))
+        self.assertNotEqual(c.stance(["DENIAL","ASSERTED"]), c.stance(["PARENT","ASSERTED"]))
+        self.assertNotEqual(c.resolution(["EXPLICIT","YES"]), c.resolution(["EXPLICIT","NO"]))
 
     def test_paths(self):
         edges = dict(a="b", b="c", c="d", e="f", f="d")
@@ -80,11 +126,6 @@ class Behavior(unittest.TestCase):
         self.assertEqual(c.measure(edges, "a", "e"),
                          dict(common="d", steps=[3,2], degree=1, removed=1, kind="COUSINS"))
 
-    def test_guard(self):
-        self.app.start_tree("A", "B")
-        for child, version in [("X", 0), ("A", 1)]:
-            with self.assertRaises(ValueError):
-                self.app.attach(1, version, child, "C", "excerpt")
-        self.sign("other")
-        with self.assertRaises(ValueError):
-            self.app.attach(1, 0, "A", "C", "excerpt")
+    def test_correction_encoding(self):
+        self.output(correction="explicit", conclusion=True)
+        self.assertEqual(c.ballot("", {}, dict(correction=["EXPLICIT"], conclusion=["YES"]), c.resolution), "RESTORED")
